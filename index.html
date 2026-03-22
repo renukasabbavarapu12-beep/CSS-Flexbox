@@ -1,23 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html>
+<head>
+    <title>Flexbox Practice</title>
+
+    <style>
+        .container {
+            display: flex;
+            width: 300px;
+            height: 300px;
+            border: 2px solid black;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+        }
+
+        .center {
+            justify-content: center;
+            align-items: center;
+        }
+
+        .navbar {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .nav-item {
+            flex: 1;
+            padding: 10px;
+            background: lightgreen;
+            text-align: center;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 200px;
+            border: 1px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .course img {
+            width: 150px;
+        }
+
+        .product {
+            display: flex;
+            max-width: 400px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .testimonial {
+            max-width: 400px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .pricing {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 200px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .pricing-row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .footer div {
+            min-width: 200px;
+            background: lightgray;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Q1: Top Left</h2>
+<div class="container">
+    <div class="box"></div>
+</div>
+
+<h2>Q2: Center</h2>
+<div class="container center">
+    <div class="box"></div>
+</div>
+
+<h2>Q3: Navbar</h2>
+<div class="navbar">
+    <div class="nav-item">Home</div>
+    <div class="nav-item">About</div>
+    <div class="nav-item">Contact</div>
+</div>
+
+<h2>Q4: Profile Card</h2>
+<div class="card">
+    <img src="https://via.placeholder.com/100">
+    <h3>Name</h3>
+    <p>Description</p>
+</div>
+
+<h2>Q5: Course Card</h2>
+<div class="card course">
+    <img src="https://via.placeholder.com/150">
+    <h3>Course Title</h3>
+    <p>Course description</p>
+</div>
+
+<h2>Q6: Product Card</h2>
+<div class="product">
+    <img src="https://via.placeholder.com/100">
+    <div>
+        <h3>Product</h3>
+        <p>Details</p>
+    </div>
+</div>
+
+<h2>Q7: Testimonial</h2>
+<div class="testimonial">
+    <p>Great product!</p>
+    <h4>- User</h4>
+</div>
+
+<h2>Q8: Pricing Card</h2>
+<div class="pricing">
+    <h3>Basic</h3>
+    <p>$10</p>
+    <button>Buy</button>
+</div>
+
+<h2>Q9: Pricing Row</h2>
+<div class="pricing-row">
+    <div class="pricing">Plan 1</div>
+    <div class="pricing">Plan 2</div>
+</div>
+
+<h2>Q10: Footer</h2>
+<div class="footer">
+    <div>Column 1</div>
+    <div>Column 2</div>
+    <div>Column 3</div>
+</div>
+
+</body>
 </html>
